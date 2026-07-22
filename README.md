@@ -103,9 +103,9 @@ GET    /api/prioridades
 
 ### Fase 1 — Planejamento e ambiente
 - [x] Definir escopo (este documento)
-- [ ] Criar repositório no GitHub com estrutura de pastas (`/frontend`, `/backend`)
-- [ ] Configurar ambiente: .NET SDK, SQL Server local/Express, Angular CLI
-- [ ] Criar diagrama simples do banco (pode usar draw.io ou dbdiagram.io)
+- [x] Criar repositório no GitHub com estrutura de pastas (`/frontend`, `/backend`)
+- [x] Configurar ambiente: .NET SDK, SQL Server local/Express, Angular CLI
+- [x] Criar diagrama simples do banco (pode usar draw.io ou dbdiagram.io)
 
 ### Fase 2 — Back-end base
 - [ ] Criar projeto ASP.NET Core Web API
