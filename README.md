@@ -108,8 +108,8 @@ GET    /api/prioridades
 - [x] Criar diagrama simples do banco (pode usar draw.io ou dbdiagram.io)
 
 ### Fase 2 — Back-end base
-- [ ] Criar projeto ASP.NET Core Web API
-- [ ] Configurar Entity Framework Core + connection string
+- [x] Criar projeto ASP.NET Core Web API
+- [x] Configurar Entity Framework Core + connection string
 - [ ] Criar entidades e migrations (Usuario, Chamado, Categoria, Prioridade, Status, Comentario)
 - [ ] Popular tabelas de domínio (seed de Categoria, Prioridade, Status)
 - [ ] Implementar autenticação (registro/login com JWT)
