@@ -34,12 +34,22 @@ O projeto tem duplo propósito:
 
 ## 4. Modelagem de dados (entidades principais)
 
+![Estrutura relacional do HelpDesk](docs/database/estrutura-banco.png)
+
+[Abrir SVG](docs/database/estrutura-banco.svg) ·
+[Scripts por tabela e relacionamentos](backend/database/estrutura-relacional.md)
+
+O diagrama representa o modelo proposto pelos scripts SQL Server.
+
+
 **Usuario**
 - Id
 - Nome
 - Email
 - SenhaHash
 - Papel (Solicitante / Tecnico / Admin)
+- Ativo
+- DataCriacao (UTC)
 
 **Chamado**
 - Id
@@ -52,6 +62,7 @@ O projeto tem duplo propósito:
 - TecnicoResponsavelId (FK, nullable)
 - DataAbertura
 - DataFechamento (nullable)
+- Versao (rowversion)
 
 **Categoria**
 - Id
@@ -159,4 +170,4 @@ GET    /api/prioridades
 
 ---
 
-**Próximo passo imediato:** criar o repositório no GitHub e já commitar este documento como `README.md` — isso já é o primeiro passo real do projeto.
+**Próximo passo:** implementar as entidades e os mapeamentos do modelo relacional no Entity Framework e gerar a migration equivalente antes de aplicar as novas tabelas.

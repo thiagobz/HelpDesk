@@ -1,0 +1,15 @@
+:On Error exit
+-- Executar com sqlcmd a partir da raiz do repositorio, selecionando -d HelpDeskDb.
+-- Requer Usuarios atualizado; cada arquivo tem sua propria transacao.
+:r backend/database/scripts/002_criar_categorias.sql
+GO
+:r backend/database/scripts/003_criar_prioridades.sql
+GO
+:r backend/database/scripts/004_criar_status.sql
+GO
+:r backend/database/scripts/005_criar_chamados.sql
+GO
+:r backend/database/scripts/006_criar_comentarios.sql
+GO
+:r backend/database/scripts/007_validar_estrutura.sql
+GO
